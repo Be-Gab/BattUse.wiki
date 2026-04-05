@@ -1,0 +1,204 @@
+# BattUse
+
+Widget verzió: 2026.04.04. 1.0 RC0 \- Teszt verzió  
+A widget jelen állapotában, megfelelő számú teszt hiányában, élesben történő használata nem javasolt.
+
+Minimum szükséges EdgeTx verzió: 2.11.5, javasolt  : 2.12.0  
+A Widget LVGL grafikai megjelenítést használ.  
+Fejlesztés során tesztelve Radiomaster TX16S rádión.
+
+## Alkalmazás célja / szolgáltatásai
+
+- Akkumulátorok repülés számlálása  
+- Repülés napló készítése  
+- mAh értékre történő repülés személyre szabható támogatása  
+- Backup fedélzeti akkumulátor kezelése  
+- Figyelmeztetések események bekövetkezésekor
+
+![FullScreen akkumulátor választás](doc-images/fullscr-showlog-A.png)
+![FullScreen akkumulátor választás](doc-images/scr-sample_b.png)
+
+
+## Pár mondat rólam
+
+Kizárólag helikoptereket reptetek, a widgetet magamnak készítettem. Most olyan állapotban van a BattUse widget, hogy úgy döntöttem megosztom, talán mást is érdekelhet. Több tovább fejlesztési lehetőséget is látok benne.  
+Az építő jellegű, kulturált kritikát szívesen meghallgatom. Ez az első publikált projektem, szóval csak kíméletesen :-)
+
+## Telepítés és használatba vétel lépései
+Telepíteni megszokott módon, a többi widgethez hasonlóan a letöltött zip tartalmát a /WIDGETS/BattUse mappába kell kicsomagolni.
+
+### Beállítások
+A rádión repülési módokat kötelező használni (Normal mode)
+Visszaszámláló időzítő beállítása
+
+### Állományok
+Az akkumulátorokat tartalmaz táblázat elkészítése és /WIDGETS/Battuse/batfiles mappába töltése.
+
+## Input értékek
+A widget teljes körű működéséhez több telemetria csatorna használatára is szükség van, ám ezek nélkül is használható.  
+
+Használható telemetria csatornák:
+- Akkumulátor pillanatnyi feszültsége  
+- Repülés során felhasznált mAh érték  
+- Repülés során elért legnagyobb pillanatnyi fogyasztás (+AMP)
+
+## Beállítási feltételek
+Normal mód használata  
+Visszaszámláló időzítő beállítása
+
+## Működés
+Telemetriai értékek és kiválasztott akkumulátor mellett használható a felhasznált mAmper értéken alapuló repülés. Beállítható a leszállási akkumulátor töltöttségi cél százaléka.
+A repülés az akkumulátor széthúzásáig tart, így normal mode-ba lépés nem jelenti a repülés végét.
+
+### Működés telemetria nélkül
+A telemetriától érkező adatok nélkül is készül bejegyzés a repülésnaplóba. A repülés végét a Normal mode-ba történő visszakapcsolás jelenti.
+Nem használható a fogyasztott mAmper értéken alapuló repülés.
+
+### Működés kiválasztott akkumulátor nélkül
+Akkumulátor nélküli repülés során nem használható a mAmp alapú repülés időzítés, az akkumulátor ciklusszámának növelése sem történik meg.
+
+## Akkumulátorokat és tulajdonságaikat tartalmazó táblázat 
+
+A táblázat bármely táblázat kezelővel, de akár egy szövegszerkesztővel is elkészíthető, formátuma csv, az oszlopokat “,” választja el, sor végjel LF (Unix),  kötelezően az alábbi fejlécet tartalmazza:  
+*“id,capacity,product,cells,maxVolt,earlyCount,count,firstStartDate,retireDate,lastStartDate”*
+
+Célszerűen annyi akkumulátorokat tartalmazó táblázatot kell készíteni, ahány modellel repülsz. Ha több modell is azonos akkumulátorokat használ, lehet közös a leíró táblázat.  
+A táblázat nevével kapcsolatban nincs megkötés, utaljon a felhasználásra (javasolt a model neve) kiterjesztése kötelezően “.csv”. A widget teljesképernyős módját elindítva, a “Inputs” oldalon a “Battery File” mezőben lehet kiválasztani a model által használt állományt.  
+Az elkészített táblázatot a /WIDGETS/Battuse/batfiles mappába kell tenni. 
+Az akkumulátorok a táblázatban található sorrendben jelennek meg.
+
+### Akkumulátorokat tartalmazó minta táblázat
+
+[Egy minta táblázatot letölthetsz innen.](files/demo_battery_file.csv)
+
+A filet a teljesképernyős mód, "Inputs" képernyőn, "Battery file" mezőben tudod kiválasztani.
+
+### Akkumulátorokat tartalmazó táblázat oszlopainak leírása
+
+**id**: Az akkumulátor egyedi azonosítója, kötelezően kitöltendő. Célszerű az akkumulátoron feltüntetni. Alfa numerikus, max 6 karakter, **egyedinek kell lennie** a táblában.  
+**capacity**:  Az akkumulátor kapacitása mAh-ban. Numerikus egész szám, 1-99999, kötelezően kitöltendő.  
+**product**: Az akkumulátor gyártója, 12 karakter  
+**cells**: Az akkumulátor cella száma, 1-99, numerikus egész, kötelezően kitöltendő.
+**maxVolt**: Az akkumulátor 100%-ra töltött cella feszültsége. Álltalában “4.2”, ha ennél nagyobb az akkumulátor “HV” jelzést kap.  
+**earlyCount**: A BattUse használata előtti startok száma.  
+**count**: A BattUse által számolt startok száma, kezdeti értéke 0 . Az akkumulátor startjainak száma \= count \+ earlyCount.  
+**firstStartDate**: Az első start dátuma, adminisztratív céllal, dátum formátumban.Lásd formátumát a leírás végén. Sosem használt akkumulátor esetén üres, BattUse kitölti.  
+**retireDate**: Használatból kivonás dátuma. Ha ki van töltve az akkumulátor nem lesz kiválasztható, kezdetben üres.  
+**lastStartDate**: utolsó start dátuma és ideje, kezdetben üres mező a BattUse tölti automatikusan.
+
+A táblázatban kötelezően használandó dátum formátum : **YYYYMMDDHHMMSS** példa: 20260314103505
+
+## Repülési napló
+
+Minden repülés végén bejegyzést készít a BattUse ami az alább ismertetett adatokat tartalmazza. Havi repülés napló készül az egyszerűbb kezelhetőség érdekében.  
+Mentési helye beállítható a "Behavier” / “Log Path" mezőben.  
+A repülés napló CSV típusú, az oszlopokat “;” választja el a sorvég jel \\n\\r, kötelezően tartalmazza a fejléc sort. Bármely táblázat kezelővel beolvasható, feldolgozható.  
+A repülés naplót tartalmazó fil neve: "FlyLog\_"\[YYYYMM\]\_\[model name\].csv Például: "FlyLog\_202601\_TRex 700X.csv"  
+A repülés napló az alábbi oszlopokat tartalmazza.  
+	
+
+| startFly | A repülés kezdetének dátuma, ideje. |
+| :---- | :---- |
+| endFly | A repülés befejezésének dátuma, ideje. |
+| flyTime | A repülés aktív ideje, ameddig a model nem Normal Mode-ban volt. Timer alapján. |
+| batteryID | A kiválasztott, használt akkumulátor egyedi azonosítója. |
+| batteryProduct | A kiválasztott, használt akkumulátor gyártójának megnevezése. |
+| startCount | Hányadik repülése volt az akkumulátornak ( batteryfile.earlyCount \+ batteryfile.count ) |
+| startBatVolt | Az akkumulátor feszültsége csatlakoztatása pillanatában. |
+| startBatPercent | Az akkumulátor töltöttségi százaléka a  feszültsége alapján csatlakoztatása pillanatában. |
+| endBatVolt | Az akkumulátor feszültsége leválasztása pillanatában. |
+| endBatPercent | Az akkumulátor töltöttségi százaléka a  feszültsége alapján leválasztása pillanatában. |
+| mAmpFly | A start során kirepült mAh mennyisége. |
+| maxAmp | A start során a legnagyobb pillanatnyi fogyasztás, Amperben. |
+
+	
+
+## Beállítások
+
+A BattUse működését befolyásoló valamennyi beállítási lehetőség a Widget teljes képernyős módjában érhető el. A teljes képernyős módba lépéshez tartsd az ujjad a képernyőn bármely BattUse widget-en és a megjelenő menüben válaszd a “Full screen” menüt. (Mint bármely más widget esetében szokásos.)  
+*Technikai megjegyzés*: A beállítások a widget mappájában (/WIDGETS/BattUse),  “\[MODELL\_NEVE\].cfg” nevű, csv típusú állományban kerülnek tárolásra. Ennek az állománynak a másolásával könnyen hozhatod létre hasonló modellek azonos beállításait, illetve a beállítások mentését, archiválását is megvalósíthatod. Soha ne módosítsd kézzel\!
+
+### Input beállítások
+
+A widget teljes képernyős módjában a “Input” képernyőn elérhető beállítások:  
+**Battery file** : A definició szerint, felhasználó által készített táblázat kiválasztása. A táblázatokat a a következő helyen keresi a program: /WIDGETS/Battuse/batfiles/\*.csv  
+**Battery Volt** : Az a kiválasztott Telemetria csatorna, ami a fő akkumulátor feszültségét adja vissza.  
+**Used mAh** : Az a kiválasztott Telemetria csatorna, ami a repülés során felhasznált mAh-t adja vissza.  
+**Max mAh** : Az a kiválasztott Telemetria csatorna, ami a repülés során maximum mAh-t adja vissza.  
+**Quick battery select channel**: A battery választás módját is meghatározza. Ha nincs kiválasztott csatorna akkor a teljes képernyős módban lehet akkumulátort választani.  
+Ha van csatorna (célszerűen valamelyik potméter: S1,S2,LS,RS) akkor azzal lehet akkumulátort választani a “Quick Select” widget megjelenítéssel..  
+**Backup battery Volt**: Amikor a fő akkumulátor leválasztásra kerül, az akkumulátor feszültsége nem 0-ra esik vissza, hanem az itt megadott szint alá. Amennyiben használsz Backup akkumulátort, fontos hogy a maradék fedélzeti feszültséghez közeli, annál magasabb értéket adj meg.  
+**Battery Cell**: Ha nincs kiválasztott akkumulátor, akkor BattUse ezzel számol. A modell repült cella száma. Ha van kiválasztott akkumulátor, akkor az akkumulátorokat tartalmazó táblázatban szereplő cella számot használja.  
+**Timer**: Kötelezően kiválasztandó timer, aminek visszaszámlálónak kell lennie. A repülési idő használata a mAh-ra történő repülés mellett is kötelező. Az aktuális idő bemondatása egyéni felelősség, a kezdeti időben feltétlenül javasolt.
+
+### Viselkedés beállítások
+
+A widget teljes képernyős módjában a “Behavior” képernyőn elérhető beállítások:  
+**Landing percent** : Az akkumulátorból annyi mAmp kirepülése a cél, hogy az akkumulátor leszálláskor az itt megadott százalékra merüljön.  
+**Log Path** : A repülési napló az itt kiválasztott mappában kerül mentésre: /LOG vagy /WIDGETS/Battuse/LOGS/. Modellenként lehet eltérő. Ne módosítsd az LOF útvonalat anélkül hogy a napló fájlokat is át mozgatnád, mert gondot okoz a későbbi napló feldolgozások során\!  
+**Dátum formátum** : A képernyőn megjelenített dátumok formátuma. (Jelezd, ha olyan formátumra van szükséged, amit a listában nem találsz.)  
+**Battery warning when connect**: Az akkumulátor csatlakoztatásakor figyelmeztet, ha nincs még kiválasztott akkumulátor.  
+**Battery warning when disconnect on fly**: Figyelmeztetés ha repülés közben az akkumulátor feszültség eltűnik. (Backup battery Volt szintre esik).  
+**Battery warning when fly begin**: Figyelmeztetés a repülés kezdetén, ha nincs akkumulátor kiválasztva.  
+**Warning when Battery connecting and Volt under**: Figyelmeztetés ha az akkumulátor csatlakoztatásakor annak töltöttsége (feszültsége) a megadott százalék alatt van.  
+**Battery over use warning**: Ha leszálláskor az akkumulátor töltöttsége (feszültsége) az itt megadott százalék alatt van, akkor az “mAh Percent” display-en az akkumulátor töltöttség százaléka figyelmeztető színnel jelenik meg.  
+**Say percent when fly mAh reach**: Az itt megadott fogyasztott mAh százalék értéknél, a százalék bemondásra kerül \- a rádió beállított nyelvén.  
+**Haptic sign when Fly mAh reach**: Az itt megadott fogyasztott mAh százalék értéknél a rádió rezgéssel jelez.  
+**Haptic warning when overuse in every sec**: Ha felhasználásra került a leszállási cél eléréséhez felhasználható mAh, akkor a megadott másodpercenként rezgéssel és bemondással jelez a rádió.
+
+### Beállítási lépések
+
+1. Akkumulátorokat tartalmazó táblázat állomány létrehozása a megadott minta alapján. Modellenként célszerű létrehozni, hogy a kiválasztás során csak a modellhez tartozó akkumulátorokból lehessen választani..  
+2. Model Timer beállítása visszaszámlálóra (Direction : "Show remain").  
+3. Input csatornák és értékek beállítása a Widget teljes képernyős módján, a “Input” képernyőn.  
+4. Viselkedés beállítása a Widget teljes képernyős módján, a “Behavior” képernyőn.
+
+Javasolt a BattUse widget használatával az EdgetTX Companion \-ban ismerkedni.
+
+## Akkumulátor választási lehetőségek
+
+Két akkumulátor választási lehetőséget kínál BattUse.Ha a “Input” képernyőn nincs kiválasztott “Qucik Battery select channel” akkor a kiválasztás a Teljes képernyőre váltással tehető meg.
+
+### Full Screen
+
+A “Select Bat” képernyőn görgethető módon megjelennek az akkumulátorok és fontosabb adataik. Az utolsó használat dátuma és ideje piros, ha az akkumulátor utolsó használata az aktuális napon történt.(Fontos információ ha nem a reptéren töltöd az akkumulátoraid. )  
+Kattints az akkumulátorra és a kiválasztás megtörténik, BattUse kilép a teljes képernyős módból.
+
+![FullScreen akkumulátor választás](doc-images/fullscr-select_battery.png)
+
+### Quick Select
+
+Ha az Input oldalon a "Quick select" csatorna be van állítva, (célszerűen egy másra nem használt görgethető csatorna) akkor a teljes képernyős módban eltűnik a “Select bat” képernyő és a választást csak a Widget, “Quick Select” display-en keresztül lehet elvégezni.  
+A beállított csatorna (például S2 tekerő) értékének változtatásával lehet akkumulátort választani.   
+A tekerő használata nem jelent akkumulátor változást, ha a repülés megkezdődött. Az akkumulátor választást úgy is zárolni lehet, ha olyan képernyőre kerül ami jelenleg nem aktív.
+A képernyőn megjelenő négyzetek egy-egy az akkumulátor listában szereplő akkumulátort jelölnek, abban a sorrendben ahogy a táblázatban szerepelnek.
+Célszerű “Quick Select”  BattUse-Display mellé olyan BattUse-Display-t elhelyezni ami az aktuális akkumulátor adatait mutatja, például: “Battery Name” , “Product, Capacity”, “LastUse”  
+Ha nincs kiválasztott Quick select csatorna, de a Quick Select  BattUse-Display képernyőre kerül, hibaüzenet jelenik meg.
+![Quick select - akkumulátor választás](doc-images/scr-quick-select.png)
+
+## Megjelenítő Widgetek
+
+BattUse többféle megjelenítést is kínál. Ennek kihasználására a BattUse widget-et többször is képernyőre teheted, majd a “Widget settings” menüben kiválaszthatod az adott widget példány által kiírt adatot.  
+A widgetek az előző repülés befejező adatait mutatják mindaddig amíg új akkumulátor nem kerül kiválasztásra vagy csatlakoztatásra.  
+A BattUse-Display-ek igazodnak a rendelkezésre álló helyhez, néhány a “Top” területre is helyezhető.
+
+Jelenleg a következő kijelzők érhetők el:
+
+| Display | Top területre helyezhető |
+| :---- | :---- |
+|Battery Name| Nem |
+|Battery Percent  | Igen |
+|Fly Time| Igen |
+|Landing target| Nem |
+|Last Use| Nem |
+|mAh Percent| Igen |
+|MAX Amp| Nem |
+|Product, Capacity| Nem |
+|Quick Select| Nem |
+|Start Count| Nem |
+
+## Repülési napló lekérdezése
+
+Teljes képernyős módban a "Log" gombra kattintva érhető el és az aktuális havi napló file-ból kerülnek megjelenítésre a legutóbbi repülési adatok. A sorra kattintva részletes repülési adatok is megtekinthetők.
+A widget korlátos futási ideje miatt csak a legutóbbi néhány repülési 
+A bővebb részletes adatok lekérdezése egy külön OneTime scripttel kerül majd feldolgozásra, ami jelenleg tervezési fázisban van.
