@@ -25,7 +25,8 @@ Telepíteni megszokott módon, a többi OneTime scripthez hasonlóan a letöltö
 
 
 ## Repülési napló lekérdezése
-A "Log" gombra kattintva érhető el a korábbi repülési adatok. 
+A "Log" gombra kattintva érhető el a korábbi repülési adatok.
+
 ![main](doc-img_BUV/BUV_Flight_Logs_Months_tx16s_26-09-27_14-55-44.png "Flight logs months" )
 
 A év-hónap sorára kattintva megjelennek a hónapban azok a napok amikor naplózott repülés történt a kiválasztott modellel.
@@ -78,7 +79,7 @@ Az akkumulátorok nem törölhetők, de használatból ki lehet vonni. Az akkumu
 ![main](doc-img_BUV/BUV_Batteries_Retire_tx16s_26-09-27_15-13-10.png "Retire battery" )
 ![main](doc-img_BUV/BUV_Batteries_UnDelete_tx16s_26-09-27_15-17-06.png "Battery Undelete " )
 
-### Technikai adatok
+### Technika![alt](url)i adatok
 Az akkumulátorok model kapcsolataik a BattUse Widget ./batfiles mappájában található fájlokban vannak tárolva. 
 - batteries.csv : Az akkumulátorok listája és adatai.
 - batmodel.csv : A model és akkumulátor kapcsolatok helye.
