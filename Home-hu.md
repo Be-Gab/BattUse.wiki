@@ -1,22 +1,28 @@
 # BattUse
 
+[To the English version](Home.md)
+
 Widget verzió: 2026.04.04. 1.0 RC0 \- Teszt verzió  
-A widget jelen állapotában, megfelelő számú teszt hiányában, élesben történő használata nem javasolt.
+A widget jelen állapotában, megfelelő számú teszt hiányában, élesben történő használata nem javasolt. Ugyanakkor nem tudok olyan helyzetről amikor a Widget hibája a repülés biztonságát befolyásolná.
 
 Minimum szükséges EdgeTx verzió: 2.11.5, javasolt  : 2.12.0  
 A Widget LVGL grafikai megjelenítést használ.  
 Fejlesztés során tesztelve Radiomaster TX16S rádión.
 
+## Kapcsolódó Tools Script : Log Viewer
+
+[BattUse Log Viewer wiki oldala](https://www.example.com)
+
 ## Alkalmazás célja / szolgáltatásai
 
-- Akkumulátorok repülés számlálása  
+- Akkumulátorok repülés számlálása
 - Repülés napló készítése  
 - mAh értékre történő repülés személyre szabható támogatása  
 - Backup fedélzeti akkumulátor kezelése  
 - Figyelmeztetések események bekövetkezésekor
 
-![FullScreen akkumulátor választás](doc-images/fullscr-showlog-A.png)
-![FullScreen akkumulátor választás](doc-images/scr-sample_b.png)
+![FullScreen akkumulátor választás](doc-img_BU/fullscr-showlog-A.png)
+![FullScreen akkumulátor választás](doc-img_BU/scr-sample_b.png)
 
 
 ## Pár mondat rólam
@@ -116,7 +122,7 @@ A repülés napló az alábbi oszlopokat tartalmazza.
 ## Beállítások
 
 A BattUse működését befolyásoló valamennyi beállítási lehetőség a Widget teljes képernyős módjában érhető el. A teljes képernyős módba lépéshez tartsd az ujjad a képernyőn bármely BattUse widget-en és a megjelenő menüben válaszd a “Full screen” menüt. (Mint bármely más widget esetében szokásos.)  
-*Technikai megjegyzés*: A beállítások a widget mappájában (/WIDGETS/BattUse),  “\[MODELL\_NEVE\].cfg” nevű, csv típusú állományban kerülnek tárolásra. Ennek az állománynak a másolásával könnyen hozhatod létre hasonló modellek azonos beállításait, illetve a beállítások mentését, archiválását is megvalósíthatod. Soha ne módosítsd kézzel\!
+*Technikai megjegyzés*: A beállítások a widget mappájában (/WIDGETS/BattUse/batfiles),  “\[MODELL\_NEVE\].cfg” nevű, csv típusú állományban kerülnek tárolásra. Ennek az állománynak a másolásával könnyen hozhatod létre hasonló modellek azonos beállításait, illetve a beállítások mentését, archiválását is megvalósíthatod. Soha ne módosítsd kézzel\!
 
 ### Input beállítások
 
@@ -157,6 +163,7 @@ Javasolt a BattUse widget használatával az EdgetTX Companion \-ban ismerkedni.
 
 ## Akkumulátor választási lehetőségek
 
+Azokból az akkumulátorokból lehet választani melyek a "BattUse Log Viewer" script-ben a modelhez hozzá lettek rendelve.
 Két akkumulátor választási lehetőséget kínál BattUse.Ha a “Input” képernyőn nincs kiválasztott “Qucik Battery select channel” akkor a kiválasztás a Teljes képernyőre váltással tehető meg.
 
 ### Full Screen
@@ -164,7 +171,7 @@ Két akkumulátor választási lehetőséget kínál BattUse.Ha a “Input” k�
 A “Select Bat” képernyőn görgethető módon megjelennek az akkumulátorok és fontosabb adataik. Az utolsó használat dátuma és ideje piros, ha az akkumulátor utolsó használata az aktuális napon történt.(Fontos információ ha nem a reptéren töltöd az akkumulátoraid. )  
 Kattints az akkumulátorra és a kiválasztás megtörténik, BattUse kilép a teljes képernyős módból.
 
-![FullScreen akkumulátor választás](doc-images/fullscr-select_battery.png)
+![FullScreen akkumulátor választás](doc-img_BU/fullscr-select_battery.png)
 
 ### Quick Select
 
@@ -174,17 +181,17 @@ A tekerő használata nem jelent akkumulátor változást, ha a repülés megkez
 A képernyőn megjelenő négyzetek egy-egy az akkumulátor listában szereplő akkumulátort jelölnek, abban a sorrendben ahogy a táblázatban szerepelnek.
 Célszerű “Quick Select”  BattUse-Display mellé olyan BattUse-Display-t elhelyezni ami az aktuális akkumulátor adatait mutatja, például: “Battery Name” , “Product, Capacity”, “LastUse”  
 Ha nincs kiválasztott Quick select csatorna, de a Quick Select  BattUse-Display képernyőre kerül, hibaüzenet jelenik meg.
-![Quick select - akkumulátor választás](doc-images/scr-quick-select.png)
+![Quick select - akkumulátor választás](doc-img_BU/scr-quick-select.png)
 
 ## Megjelenítő Widgetek
 
 BattUse többféle megjelenítést is kínál. Ennek kihasználására a BattUse widget-et többször is képernyőre teheted, majd a “Widget settings” menüben kiválaszthatod az adott widget példány által kiírt adatot.  
 A widgetek az előző repülés befejező adatait mutatják mindaddig amíg új akkumulátor nem kerül kiválasztásra vagy csatlakoztatásra.  
-A BattUse-Display-ek igazodnak a rendelkezésre álló helyhez, néhány a “Top” területre is helyezhető.
+A BattUse-Display-ek igazodnak a rendelkezésre álló helyhez, néhány a "Top Bar" területre is helyezhető.
 
 Jelenleg a következő kijelzők érhetők el:
 
-| Display | Top területre helyezhető |
+| Display | "Top Bar" területre helyezhető |
 | :---- | :---- |
 |Battery Name| Nem |
 |Battery Percent  | Igen |
@@ -199,6 +206,6 @@ Jelenleg a következő kijelzők érhetők el:
 
 ## Repülési napló lekérdezése
 
-Teljes képernyős módban a "Log" gombra kattintva érhető el és az aktuális havi napló file-ból kerülnek megjelenítésre a legutóbbi repülési adatok. A sorra kattintva részletes repülési adatok is megtekinthetők.
-A widget korlátos futási ideje miatt csak a legutóbbi néhány repülési 
-A bővebb részletes adatok lekérdezése egy külön OneTime scripttel kerül majd feldolgozásra, ami jelenleg tervezési fázisban van.
+Teljes képernyős módban a "Log" gombra kattintva érhetők el a repülési napló file-ból a legutóbbi repülési adatok. A sorra kattintva részletes repülési adatok is megtekinthetők.
+A widget korlátos futási ideje miatt csak az aktuálsi nap repülései tekinthetők meg. 
+A bővebb részletes adatok lekérdezése a "BattUse Log Viewer" OneTime scripttel történik.
