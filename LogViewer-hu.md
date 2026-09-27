@@ -30,12 +30,15 @@ A "Log" gombra kattintva érhető el a korábbi repülési adatok.
 ![main](doc-img_BUV/BUV_Flight_Logs_Months_tx16s_26-09-27_14-55-44.png "Flight logs months" )
 
 A év-hónap sorára kattintva megjelennek a hónapban azok a napok amikor naplózott repülés történt a kiválasztott modellel.
+
 ![main](doc-img_BUV/BUV_Flight_Logs_Days_tx16s_26-09-27_14-56-14.png "Flight logs days" )
 
 A dátumra kattintva a nap repülései láthatók fontosabb adataikkal.
+
 ![main](doc-img_BUV/BUV_Flight_Logs_OneDay_tx16s_26-09-27_14-56-48.png "Flight logs one day" )
 
 A napi repülésre kattitva a repülés összes elérhető adata látható.
+
 ![main](doc-img_BUV/BUV_Flight_Logs_Flight_tx16s_26-09-27_14-58-44.png "Flight logs flight" )
 
 ## Repülések összesített adatai
