@@ -43,26 +43,33 @@ A napi repülésre kattitva a repülés összes elérhető adata látható.
 
 ## Repülések összesített adatai
 A model kiválasztása után (ha vannak log bejegyzések) az előre beállított időszakokra vagy egyedileg beállított kezdő és zárodátummal lehet összesítést készíteni.
+
 ![main](doc-img_BUV/BUV_Stat_tx16s_26-09-27_14-59-35.png "Stat" )
 
 A kijelölt időszak összesített adatai.
+
 ![main](doc-img_BUV/BUV_Stat_Total_tx16s_26-09-27_15-00-23.png "Stat total" )
 
 A BatStat gombra kattintva az összesített adatok a használt akkumlátoronként is elérhető. Az akkumulátor neve alatti sáv az adott akkumulátor használati arányát mutatja meg a leggyakrabban használt akkumulátorhoz képest.
+
 ![main](doc-img_BUV/BUV_Stat_Total_BatStat_tx16s_26-09-27_15-01-27.png "Stat batteries" )
 
 Az akkumulátorra kattintva az akkumulátor összesített adatai láthatók.
+
 ![main](doc-img_BUV/BUV_Stat_Total_BatDetails_tx16s_26-09-27_15-02-34.png "Stat battery details" )
 
 ## Akkumulátor lista
 A használatban lévő akkumulátorok listája. 
+
 ![main](doc-img_BUV/BUV_Batteries_tx16s_26-09-27_15-04-02.png "Battery list" )
 
 A listát szűrni lehet az akkumulátor cella számára és az akkumulátor állapotára is. Lehetséges állapotok **A használatban** és a **Használatból kivont**.
+
 ![main](doc-img_BUV/BUV_Batteries_Filter_tx16s_26-09-27_15-16-47.png "Filter battery" )
 
 Az "Add Battery" gombbal új akkumulátort lehet rögzíteni
 Az akkumulátor ID, az akkumulátor neve amit célszerűen az akkumulátoron is szerepeltess. Az azonosítónak egyedinek kell lennie és a későbbiekben nem módosítható.
+
 ![main](doc-img_BUV/BUV_Batteries_Add_tx16s_26-09-27_15-09-25.png "Add battery" )
 
 Az akkumulátor további adatai később módosíthatók.
@@ -76,13 +83,15 @@ A módosításokat a **Save** gombbal kell elmenteni.
 ![main](doc-img_BUV/BUV_Batteries_Edit_tx16s_26-09-27_15-07-05.png "Edit battery" )
 
 Az akkumlátorokat össze kell kapcsolni modellekkel, hogy a BatUse Widget csak azokat az akkumulátorokat jelenítse meg melyek ahhoz a modelhez kapcsolhatók. Csak azok a modellek jelennek meg amelyek képernyőjén ( Model UI) a BatUse widget beállításra került. Egy akkumulátorhoz több model is kapcsolható. A beállítást a **Save** gombbal menteni kell.
+
 ![main](doc-img_BUV/BUV_Batteries_Assign_tx16s_26-09-27_15-12-09.png "Assign battery" )
 
 Az akkumulátorok nem törölhetők, de használatból ki lehet vonni. Az akkumulátorhoz kapcsolt modelek változatlanok maradnak, így amikor ismét munkába akarod fogni a nyugdíjazott akkumulátort a korábbi modeleknél kiválasztható lesz.
+
 ![main](doc-img_BUV/BUV_Batteries_Retire_tx16s_26-09-27_15-13-10.png "Retire battery" )
 ![main](doc-img_BUV/BUV_Batteries_UnDelete_tx16s_26-09-27_15-17-06.png "Battery Undelete " )
 
-### Technika![alt](url)i adatok
+### Technikai adatok
 Az akkumulátorok model kapcsolataik a BattUse Widget ./batfiles mappájában található fájlokban vannak tárolva. 
 - batteries.csv : Az akkumulátorok listája és adatai.
 - batmodel.csv : A model és akkumulátor kapcsolatok helye.
@@ -92,7 +101,7 @@ Figyelem a fájlok a sorok Unix sorvég jelekkel (LF) vannak határolva. Kézzel
 ## Hibaüzenetek jelentése, kezelése
 ### You have to install BattUse Widget.
 LogVewer script nem használható a BatUse Widget telepítése nélkül. A két alkalmazás szorosan együttműködik.
-		
+
 ### You have to model settings in BattUse Widget. (Have to be .cfg file there.)
 Jelenleg nincs egyetlen olyan model sem, aminek a képernyőjén szerepelne beállított BattUse Widget.
 

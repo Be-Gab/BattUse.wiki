@@ -15,8 +15,8 @@ Tested during development on a Radiomaster TX16S radio.
 - Backup battery management  
 - Warnings on specific events
 
-![FullScreen battery selection](doc-images/fullscr-showlog-A.png)
-![FullScreen battery selection](doc-images/scr-sample_b.png)
+![FullScreen battery selection](doc-img_BU/fullscr-showlog-A.png)
+![FullScreen battery selection](doc-img_BU/scr-sample_b.png)
 
 ## A few words about me
 
@@ -75,21 +75,20 @@ mAh-based timing and automatic cycle counting are disabled.
 
 Sample pages:
 
-![FullScreen battery selection](doc-images/scr-sample.png)
+![FullScreen battery selection](doc-img_BU/scr-sample.png)
 
-![FullScreen battery selection](doc-images/scr-sample_b.png)
+![FullScreen battery selection](doc-img_BU/scr-sample_b.png)
 
 
 ## Battery Definition Table
+
+The best w
 
 The battery table can be created with any spreadsheet software or even a text editor.  
 Format: **CSV**, columns separated by commas (`,`), line ending: **LF** (Unix).  
 The file **must** contain the following header:
 
 `"id,capacity,product,cells,maxVolt,earlyCount,count,firstStartDate,retireDate,lastStartDate"`
-
-It is recommended to create one battery file per model (or one shared file if multiple models use the same batteries).  
-File name is free (preferably model name), but the extension **must** be `.csv`.
 
 Place the file in: `/WIDGETS/Battuse/batfiles/`
 
@@ -167,12 +166,12 @@ To enter Full Screen: long-press any BattUse widget → select **Full screen**.
 ### 1. Full Screen Selection
 In Full Screen mode → **Select Bat** screen shows all batteries with details.
 
-![FullScreen battery selection](doc-images/fullscr-select_battery.png)
+![FullScreen battery selection](doc-img_BU/fullscr-select_battery.png)
 
 ### 2. Quick Select
 If a **Quick battery select channel** is assigned, you can change batteries by turning a potentiometer while the Quick Select display is visible.
 
-![Quick Select](doc-images/scr-quick-select.png)
+![Quick Select](doc-img_BU/scr-quick-select.png)
 
 ## Available Displays
 
