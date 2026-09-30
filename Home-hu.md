@@ -22,7 +22,7 @@ Fejlesztés során tesztelve Radiomaster TX16S rádión.
 
 ## Kapcsolódó Tools Script : BattUse Log Viewer
 
-[BattUse Log Viewer wiki oldala](https://www.example.com)
+[BattUse Log Viewer wiki oldala](LogViewer-hu.md)
 
 ## Pár mondat rólam
 
@@ -39,7 +39,7 @@ Telepíteni a megszokott módon, a többi widgethez hasonlóan a letöltött zip
 A rádión repülési módokat kötelező használni (Normal mode)
 **Visszaszámláló** időzítő beállítása
 
-## Input értékek
+### Input értékek
 
 A widget teljes körű működéséhez több telemetria csatorna használatára is szükség van, ám ezek nélkül is használható.  
 
@@ -49,7 +49,7 @@ Használható telemetria csatornák:
 - Repülés során felhasznált mAh érték  
 - Repülés során elért legnagyobb pillanatnyi fogyasztás (+AMP)
 
-## Beállítási feltételek
+### Beállítási feltételek
 
 Normal mód használata  
 Visszaszámláló időzítő beállítása
@@ -67,33 +67,6 @@ Nem használható a fogyasztott mAmper értéken alapuló repülés.
 ### Működés kiválasztott akkumulátor nélkül
 
 Akkumulátor nélküli repülés során nem használható a mAmp alapú repülés időzítés, az akkumulátor ciklusszámának növelése sem történik meg.
-
-## Repülési napló
-
-Minden repülés végén bejegyzést készít a BattUse ami az alább ismertetett adatokat tartalmazza. Napi repülés napló készül az egyszerűbb kezelhetőség érdekében.  
-Mentési helye beállítható a "Behavier” / “Log Path" mezőben.  
-A repülés napló CSV típusú, az oszlopokat “,” választja el a sorvég jel \\n\\r, kötelezően tartalmazza a fejléc sort. Bármely táblázat kezelővel beolvasható, feldolgozható.  
-A repülés naplót tartalmazó file neve: "FlyLog\_"\[YYYYMMDD\]\_\[model name\].csv Például: "FlyLog\_20260131\_TRex 700X.csv"  
-
-
-![](C:\Users\Gábor\Documents\EdgeTX212\SdCard\WIDGETS\BattUse\documents\BattUse.wiki\doc-img_BU\fullscr-showlog-A.png)
-
-A repülés napló az alábbi oszlopokat tartalmazza.  
-
-| Mező            | Leírás                                                                                    |
-|:--------------- |:----------------------------------------------------------------------------------------- |
-| startFly        | A repülés kezdetének dátuma, ideje.                                                       |
-| endFly          | A repülés befejezésének dátuma, ideje.                                                    |
-| flyTime         | A repülés aktív ideje, ameddig a model nem Normal Mode-ban volt. Timer alapján.           |
-| batteryID       | A kiválasztott, használt akkumulátor egyedi azonosítója.                                  |
-| batteryProduct  | A kiválasztott, használt akkumulátor gyártójának megnevezése.                             |
-| startCount      | Hányadik repülése volt az akkumulátornak ( batteryfile.earlyCount \+ batteryfile.count )  |
-| startBatVolt    | Az akkumulátor feszültsége csatlakoztatása pillanatában.                                  |
-| startBatPercent | Az akkumulátor töltöttségi százaléka a  feszültsége alapján csatlakoztatása pillanatában. |
-| endBatVolt      | Az akkumulátor feszültsége leválasztása pillanatában.                                     |
-| endBatPercent   | Az akkumulátor töltöttségi százaléka a  feszültsége alapján leválasztása pillanatában.    |
-| mAmpFly         | A start során kirepült mAh mennyisége.                                                    |
-| maxAmp          | A start során a legnagyobb pillanatnyi fogyasztás, Amperben.                              |
 
 ## Beállítások
 
@@ -195,58 +168,14 @@ Teljes képernyős módban a "Log" gombra kattintva érhetők el a repülési na
 A widget korlátos futási ideje miatt csak az aktuálsi nap repülései tekinthetők meg. 
 A bővebb részletes adatok lekérdezése a "*BattUse Log Viewer*" OneTime scripttel történik.
 
-# Technikai adatok
+![](C:\Users\Gábor\Documents\EdgeTX212\SdCard\WIDGETS\BattUse\documents\BattUse.wiki\doc-img_BU\fullscr-showlog-A.png)
 
-## Akkumulátorokat és tulajdonságaikat tartalmazó táblázatról
+![](C:\Users\Gábor\Documents\EdgeTX212\SdCard\WIDGETS\BattUse\documents\BattUse.wiki\doc-img_BU\fullscr-show%20log-B.png)
 
-A legjobb mód a "BattUse Log Viewer" tool scrip használatával kialakítani az akkumulátorokat tartalmazó listát, de kézzel is megteheted. Ez az első használatba vétel során lehet gyorsabb.
-A táblázat bármely táblázat kezelővel, de akár egy szövegszerkesztővel is elkészíthető, formátuma csv, az oszlopokat "," választja el, sor végjel **LF** (Unix),  kötelezően az alábbi fejlécet tartalmazza:  
+Minden repülés végén BattUse bejegyzést készít a napi repüléseket tartalmazó napló állományba.
 
-*“id,maxCapacity,product,cells,maxVolt,earlyCount,count,firstStartDate,retireDate,lastStartDate,capacity"*
+Mentési helye beállítható a "Behavier” / “Log Path" mezőben.
 
-Az elkészített táblázatot a /WIDGETS/Battuse/batfiles mappába kell tenni, kötelezően **batfiles.csv** néven.
-Az akkumulátorok a táblázatban található sorrendben jelennek meg a kiválasztás során.
+A repülés naplót tartalmazó file neve: 
 
-### Akkumulátorokat tartalmazó minta táblázat
-
-[Egy minta táblázatot letölthetsz innen.](files/demo_batteries.csv)
-
-### Akkumulátorokat tartalmazó táblázat oszlopainak leírása
-
-**Figyelem!** A program nem ellenőrzi az adatokat, azokat helyesnek várja el. Hibás adatok hibás működést eredményeznek!!
-
-| Mező neve          | Leírás                                                                                                                                                                                                                                                                 |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **id**             | Az akkumulátor egyedi azonosítója, **kötelezően kitöltendő**. Célszerű az akkumulátoron feltüntetni. Alfa numerikus, max 6 karakter, **egyedinek kell lennie** a táblában.                                                                                             |
-| **maxCapacity**    | Az akkumulátor kapacitása mAh-ban. Numerikus egész szám, 1-99999, kötelezően kitöltendő. Gyári érték ami az akkumulátoron fel van tüntetve.                                                                                                                            |
-| **product**        | Az akkumulátor gyártója, 12 karakter                                                                                                                                                                                                                                   |
-| **cells**          | Az akkumulátor cella száma, 1-99, numerikus egész, kötelezően kitöltendő.                                                                                                                                                                                              |
-| **maxVolt**        | Az akkumulátor 100%-ra töltött cella feszültsége. Álltalában “4.2”, ha ennél nagyobb az akkumulátor “HV” jelzést kap.                                                                                                                                                  |
-| **earlyCount**     | A BattUse használata előtti startok száma.                                                                                                                                                                                                                             |
-| **count**          | A BattUse által számolt startok száma, kezdeti értéke 0 . Az akkumulátor startjainak száma \= count \+ earlyCount.                                                                                                                                                     |
-| **firstStartDate** | Az első start dátuma, adminisztratív céllal, dátum formátumban.Lásd formátumát a leírás végén. Sosem használt akkumulátor esetén üres, BattUse kitölti.                                                                                                                |
-| **retireDate**     | Használatból kivonás dátuma. Ha ki van töltve az akkumulátor nem lesz kiválasztható, kezdetben üres.                                                                                                                                                                   |
-| **lastStartDate**  | utolsó start dátuma és ideje, kezdetben üres mező a BattUse tölti automatikusan.                                                                                                                                                                                       |
-| **capacity**       | <= maxCapacity, Numerikus egész szám, 1-99999, **kötelezően kitöltendő**. Az a kapacitás mAh-ban ami az akkumulátorból maximálisan kihasználható. Függ az akkumulátor korától, teljesített startoktól, állapotától. Ez az alapja a %-os merítési cél meghatározásának. |
-
-A táblázatban kötelezően használandó dátum formátum : **YYYYMMDDHHMMSS** példa: 20260314103505
-
-## Akkumulátorokat modelekhez kapcsoló táblázatról
-
-A legjobb mód a "BattUse Log Viewer" tool scrip használatával kialakítani az akkumulátorokat modelekkel összekapcsoló listát, de kézzel is megteheted. Ez az első használatba vétel során lehet gyorsabb.
-A táblázat bármely táblázat kezelővel, de akár egy szövegszerkesztővel is elkészíthető, formátuma csv, az oszlopokat "," választja el, sor végjel **LF** (Unix),  kötelezően az alábbi fejlécet tartalmazza:  
-*"batID,modelName"*
-
-### Akkumulátorokat modelekhez kapcsoló minta táblázat
-
-[Egy minta táblázatot letölthetsz innen.](files/demo_batmodel.csv)
-
-### Akkumulátorokat modelekhez kapcsoló táblázat oszlopainak leírása
-
-**Figyelem!** A program nem ellenőrzi az adatokat, azokat helyesnek várja el. Hibás adatok hibás működést eredményeznek.
-Egy akkumulátorhoz több model is kapcsolható, több sorban.
-
-| Mező neve     | Leírás                                                                                                                                                                                       |
-| ------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **batID**     | Az akumulátor táblában megadott akkumulátor "id" mező értéke.                                                                                                                                |
-| **modelName** | Az akkumulátorhoz kapcsolt model neve. Csak azok a modelek értelmezettek, melyek képernyőjén beállításra került a BattUse Widget (létezik a [model neve].cfg file a BattUse/models mappában) |
+"FlyLog\_"\[YYYYMMDD\]\_\[model name\].csv Például: "FlyLog\_20260131\_TRex 700X.csv"
