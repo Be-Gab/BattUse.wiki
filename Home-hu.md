@@ -1,9 +1,9 @@
 # BattUse
 
-[To the English version](Home.md)
+[To the English version](Home)
 
 Widget verzió: 2026.10.01. 1.0 RC0 \- Teszt verzió  
-A widget jelen állapotában, megfelelő számú teszt hiányában, élesben történő használata nem javasolt. Ugyanakkor nem tudok olyan helyzetről amikor a Widget hibája a repülés biztonságát befolyásolná.
+A widget jelen állapotában, megfelelő számú teszt hiányában, élesben történő használata nem javasolt. Ugyanakkor nem tudok olyan helyzetről amikor a Widget hibája a repülés biztonságát befolyásolná. Hónapok óta használom minden probléma nélkül.
 
 Minimum szükséges EdgeTx verzió: 2.11.5, Javasolt a legfrissebb. 
 A Widget LVGL grafikai megjelenítést használ.  
@@ -16,7 +16,7 @@ Fejlesztés során tesztelve Radiomaster TX16S rádión.
 ## Alkalmazás célja / szolgáltatásai
 
 - Akkumulátorok repülés számlálása
-- Repülés napló készítése  
+- Repülés napló készítése és megjelenítése 
 - mAh értékre történő repülés személyre szabható támogatása  
 - Backup fedélzeti akkumulátor kezelése  
 - Figyelmeztetések események bekövetkezésekor
@@ -38,10 +38,10 @@ Az angol nyelv nem a legnagyobb erősségem, ezért a dokumentáció nyelvi jav�
 
 Telepíteni a megszokott módon, a többi widgethez hasonlóan a letöltött zip tartalmát a /WIDGETS/BattUse mappába kell kicsomagolni.
 
-### Beállítások
+### Beállítási feltételek
 
-A rádión repülési módokat kötelező használni (Normal mode)
-**Visszaszámláló** időzítő beállítása
+A rádión a repülési módokat (FM-0, FM-1,..) kötelező használni, ez fogja megmutatni a repülés kezdetét és végét. Ha van telemetria adat az akkumulátor feszültségről, akkor az a repülés napló készítést támogatja.
+A **Visszaszámláló** időzítő használata kötelező.
 
 ### Input értékek
 
@@ -51,12 +51,7 @@ Használható telemetria csatornák:
 
 - Akkumulátor pillanatnyi feszültsége  
 - Repülés során felhasznált mAh érték  
-- Repülés során elért legnagyobb pillanatnyi fogyasztás (+AMP)
-
-### Beállítási feltételek
-
-Normal mód használata  
-Visszaszámláló időzítő beállítása
+- Repülés során elért legnagyobb pillanatnyi fogyasztás (+AMP) 
 
 ## Működés
 
@@ -75,7 +70,6 @@ Akkumulátor nélküli repülés során nem használható a mAmp alapú repülé
 ## Beállítások
 
 A BattUse működését befolyásoló valamennyi beállítási lehetőség a Widget teljes képernyős módjában érhető el. A teljes képernyős módba lépéshez tartsd az ujjad a képernyőn bármely BattUse widget-en és a megjelenő menüben válaszd a “Full screen” menüt. (Mint bármely más widget esetében szokásos.)  
-*Technikai megjegyzés*: A beállítások a widget mappájában (/WIDGETS/BattUse/batfiles),  “\[MODELL\_NEVE\].cfg” nevű, csv típusú állományban kerülnek tárolásra. Ennek az állománynak a másolásával könnyen hozhatod létre hasonló modellek azonos beállításait, illetve a beállítások mentését, archiválását is megvalósíthatod. Tartalmát soha ne módosítsd kézzel\!
 
 ### Input beállítások
 
@@ -91,7 +85,7 @@ Ha van csatorna (célszerűen valamelyik potméter: S1,S2,LS,RS) akkor azzal leh
 **Battery Cell**: Ha nincs kiválasztott akkumulátor, akkor BattUse ezzel számol. A model repült cella száma. Ha van kiválasztott akkumulátor, akkor az akkumulátorokat tartalmazó táblázatban szereplő cella számot használja.  
 **Timer**: Kötelezően kiválasztandó timer, aminek visszaszámlálónak kell lennie. A repülési idő használata a mAh-ra történő repülés mellett is kötelező. Az aktuális idő bemondatása egyéni felelősség, a kezdeti időben feltétlenül javasolt. Elhagyható ha a mA-ra történő repülés idő meghatározás megfelelően működik.
 
-![](C:\Users\Gábor\Documents\EdgeTX212\SdCard\WIDGETS\BattUse\documents\BattUse.wiki\doc-img_BU\fullscr-set%20inputs.png)
+![setinputs](doc-img_BU\fullscr-setInputs.png "Set Inputs")
 
 ### Viselkedés beállítások
 
@@ -108,9 +102,9 @@ A widget teljes képernyős módjában a “Behavior” képernyőn elérhető b
 **Haptic sign when Fly mAh reach**: Az itt megadott fogyasztott mAh százalék értéknél a rádió rezgéssel jelez.  
 **Haptic warning when overuse in every sec**: Ha felhasználásra került a leszállási cél eléréséhez felhasználható mAh, akkor a megadott másodpercenként rezgéssel és bemondással jelez a rádió.
 
-![](C:\Users\Gábor\Documents\EdgeTX212\SdCard\WIDGETS\BattUse\documents\BattUse.wiki\doc-img_BU\fullscr-behavior-A.png)
+![behavior](doc-img_BU\fullscr-behavior-A.png "Behavior")
 
-![](C:\Users\Gábor\Documents\EdgeTX212\SdCard\WIDGETS\BattUse\documents\BattUse.wiki\doc-img_BU\fullscr-behavior-B.png)
+![behaviorB](doc-img_BU\fullscr-behavior-B.png "Behavior")
 
 ### Beállítási lépések
 
@@ -171,9 +165,9 @@ Teljes képernyős módban a "Log" gombra kattintva érhetők el a repülési na
 A widget korlátos futási ideje miatt csak az aktuálsi nap repülései tekinthetők meg. 
 A bővebb részletes adatok lekérdezése a "*BattUse Log Viewer*" OneTime scripttel történik.
 
-![](C:\Users\Gábor\Documents\EdgeTX212\SdCard\WIDGETS\BattUse\documents\BattUse.wiki\doc-img_BU\fullscr-showlog-A.png)
+![showlogA](doc-img_BU\fullscr-showlog-A.png "Show log")
 
-![](C:\Users\Gábor\Documents\EdgeTX212\SdCard\WIDGETS\BattUse\documents\BattUse.wiki\doc-img_BU\fullscr-show%20log-B.png)
+![showlogB](doc-img_BU\fullscr-showlog-B.png "Show log")
 
 Minden repülés végén BattUse bejegyzést készít a napi repüléseket tartalmazó napló állományba.
 

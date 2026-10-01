@@ -4,17 +4,28 @@
 
 [To the English version](Home.md)
 
+Ebben a szakaszban olyan leírásokat találsz melyek bizonyos esetekben könnyebbé tehetik a használatot, ugyanakkor minimális informatikai tapasztalatot és nagy odafigyelést igényelő műveletek.
+
+**Mindig készíts mentést, tanulmányozd a minta állományokat!**
+
 ## Technikai adatok
 
 Az akkumulátorok és model kapcsolataik a BattUse Widget ./batfiles mappájában található fájlokban vannak tárolva.
 
-batteries.csv : Az akkumulátorok listája és adatai.
+*batteries.csv* : Az akkumulátorok listája és adatai.
 
-batmodel.csv : A model és akkumulátor kapcsolatok helye.
+*batmodel.csv* : A model és akkumulátor kapcsolatokat tartalmazza.
 
+Figyelem a fájlok a sorok Unix sorvég jelekkel (**LF**) vannak határolva. Kézzel módosítani körültekintést igényel. **Mindig készíts mentést!** 
 
-Figyelem a fájlok a sorok Unix sorvég jelekkel (**LF**) vannak határolva. Kézzel módosítani körültekintést igényel. **Mindig készíts mentést!** A scriptek a hibás állományokat, hibásan kitöltött mezőket nem tolerálják.
+<u>A scriptek a hibás állományokat, hibásan kitöltött mezőket nem tolerálják.</u>
 **Ezeket a fájlokat biztonsági okokból érdemes időnként archiválni!**
+
+## Model beállítások
+
+A model beállítások (Inputs,Behavier) a widget mappájában /WIDGETS/BattUse/models , “\[MODELL\_NEVE\].cfg” nevű, csv típusú állományban kerülnek tárolásra. Ennek az állománynak a másolásával könnyen hozhatod létre hasonló modellek azonos beállításait, illetve a beállítások mentését, archiválását is megvalósíthatod. A file nevében a model nevének pontosnak kell lennie!
+
+Tartalmát soha ne módosítsd kézzel\!
 
 ## Repülési napló
 

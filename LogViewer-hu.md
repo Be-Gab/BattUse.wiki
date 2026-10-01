@@ -3,7 +3,7 @@
 [To the English version](LogViewer)
 
 Widget verzió: 2026.10.01. 1.0 RC0 \- Teszt verzió  
-A widget jelen állapotában, megfelelő számú teszt hiányában, élesben történő használata nem javasolt. Ugyanakkor nem tudok olyan helyzetről amikor a Widget hibája a repülés biztonságát befolyásolná.
+A widget jelen állapotában, megfelelő számú teszt hiányában, élesben történő használata nem javasolt. Ugyanakkor nem tudok olyan helyzetről amikor a Widget hibája a repülés biztonságát befolyásolná. Hónapok óta használom minden probléma nélkül.
 
 Minimum szükséges EdgeTx verzió: 2.11.5, Javasolt a legfrissebb. 
 A Widget LVGL grafikai megjelenítést használ.  
