@@ -30,58 +30,58 @@ Telepíteni megszokott módon, a többi OneTime scripthez hasonlóan a letöltö
 
 ## Scrip indítása
 
-![main](doc-img_BUV\BUV_App_Start_tx16s_26-09-27_14-54-47.png "App Start")
+![appstart](doc-img_BUV\BUV_App_Start_tx16s_26-09-27_14-54-47.png "App Start")
 
 ## Repülési napló lekérdezése
 
 A "Log" gombra kattintva érhetők el a korábbi repülési adatok.
 
-![main](doc-img_BUV\BUV_Flight_Logs_Months_tx16s_26-09-27_14-55-44.png "Month logs")
+![logmonths](doc-img_BUV\BUV_Flight_Logs_Months_tx16s_26-09-27_14-55-44.png "Month logs")
 
 A év-hónap sorára kattintva megjelennek a hónapban azok a napok amikor naplózott repülés történt a kiválasztott modellel.
 
-![main](doc-img_BUV/BUV_Flight_Logs_Days_tx16s_26-09-27_14-56-14.png "Flight logs days" )
+![logdays](doc-img_BUV\BUV_Flight_Logs_Days_tx16s_26-09-27_14-56-14.png "Flight logs days" )
 
 A dátumra kattintva a nap repülései láthatók fontosabb adataikkal.
 
-![main](doc-img_BUV/BUV_Flight_Logs_OneDay_tx16s_26-09-27_14-56-48.png "Flight logs one day" )
+![oneday](doc-img_BUV\BUV_Flight_Logs_OneDay_tx16s_26-09-27_14-56-48.png "Flight logs one day" )
 
 A napi repülésre kattitva a repülés összes elérhető adata látható.
 
-![main](doc-img_BUV/BUV_Flight_Logs_Flight_tx16s_26-09-27_14-58-44.png "Flight logs flight" )
+![flightlogs](doc-img_BUV\BUV_Flight_Logs_Flight_tx16s_26-09-27_14-58-44.png "Flight logs flight" )
 
 ## Repülések összesített adatai
 
 A model kiválasztása után (ha vannak log bejegyzések) az előre beállított időszakokra vagy egyedileg beállított kezdő és zárodátummal lehet összesítést készíteni.
 
-![main](doc-img_BUV/BUV_Stat_tx16s_26-09-27_14-59-35.png "Stat" )
+![stat](doc-img_BUV\BUV_Stat_tx16s_26-09-27_14-59-35.png "Stat" )
 
 A kijelölt időszak összesített adatai.
 
-![main](doc-img_BUV/BUV_Stat_Total_tx16s_26-09-27_15-00-23.png "Stat total" )
+![total](doc-img_BUV/BUV_Stat_Total_tx16s_26-09-27_15-00-23.png "Stat total" )
 
 A BatStat gombra kattintva az összesített adatok a használt akkumlátoronként is elérhető. Az akkumulátor neve alatti sáv az adott akkumulátor használati arányát mutatja meg a leggyakrabban használt akkumulátorhoz képest.
 
-![main](doc-img_BUV/BUV_Stat_Total_BatStat_tx16s_26-09-27_15-01-27.png "Stat batteries" )
+![batstat](doc-img_BUV/BUV_Stat_Total_BatStat_tx16s_26-09-27_15-01-27.png "Stat batteries" )
 
 Az akkumulátorra kattintva az akkumulátor összesített adatai láthatók.
 
-![main](doc-img_BUV/BUV_Stat_Total_BatDetails_tx16s_26-09-27_15-02-34.png "Stat battery details" )
+![batdetails](doc-img_BUV/BUV_Stat_Total_BatDetails_tx16s_26-09-27_15-02-34.png "Stat battery details" )
 
 ## Akkumulátor lista
 
 A használatban lévő akkumulátorok listája. 
 
-![main](doc-img_BUV/BUV_Batteries_tx16s_26-09-27_15-04-02.png "Battery list" )
+![bat](doc-img_BUV/BUV_Batteries_tx16s_26-09-27_15-04-02.png "Battery list" )
 
 A listát szűrni lehet az akkumulátor cella számára és az akkumulátor állapotára is. Lehetséges állapotok **A használatban** és a **Használatból kivont**.
 
-![main](doc-img_BUV/BUV_Batteries_Filter_tx16s_26-09-27_15-16-47.png "Filter battery" )
+![filter](doc-img_BUV/BUV_Batteries_Filter_tx16s_26-09-27_15-16-47.png "Filter battery" )
 
 Az "Add Battery" gombbal új akkumulátort lehet rögzíteni
 Az akkumulátor ID, az akkumulátor neve amit célszerűen az akkumulátoron is szerepeltess. Az azonosítónak egyedinek kell lennie és a későbbiekben nem módosítható.
 
-![main](doc-img_BUV/BUV_Batteries_Add_tx16s_26-09-27_15-09-25.png "Add battery" )
+![add](doc-img_BUV/BUV_Batteries_Add_tx16s_26-09-27_15-09-25.png "Add battery" )
 
 Az akkumulátor további adatai később módosíthatók.
 Fontosabb mezők:
@@ -96,12 +96,12 @@ Fontosabb mezők:
 
 Az akkumlátorokat össze kell kapcsolni modellekkel, hogy a BatUse Widget csak azokat az akkumulátorokat jelenítse meg melyek ahhoz a modelhez kapcsolhatók. Csak azok a modellek jelennek meg amelyek képernyőjén ( Model UI) a BatUse widget beállításra került. Egy akkumulátorhoz több model is kapcsolható. A beállítást a **Save** gombbal menteni kell.
 
-![main](doc-img_BUV/BUV_Batteries_Assign_tx16s_26-09-27_15-12-09.png "Assign battery" )
+![assign](doc-img_BUV/BUV_Batteries_Assign_tx16s_26-09-27_15-12-09.png "Assign battery" )
 
 Az akkumulátorok nem törölhetők, de használatból ki lehet vonni. Az akkumulátorhoz kapcsolt modelek változatlanok maradnak, így amikor ismét munkába akarod fogni a nyugdíjazott akkumulátort a korábbi modeleknél kiválasztható lesz.
 
-![main](doc-img_BUV/BUV_Batteries_Retire_tx16s_26-09-27_15-13-10.png "Retire battery" )
-![main](doc-img_BUV/BUV_Batteries_UnDelete_tx16s_26-09-27_15-17-06.png "Battery Undelete " )
+![retire](doc-img_BUV/BUV_Batteries_Retire_tx16s_26-09-27_15-13-10.png "Retire battery" )
+![towork](doc-img_BUV/BUV_Batteries_UnDelete_tx16s_26-09-27_15-17-06.png "Battery Undelete " )
 
 Technikai adatok
 

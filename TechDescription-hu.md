@@ -2,7 +2,7 @@
 
 # BattUse Log Viewer
 
-[To the English version](Home.md)
+[To the English version](Home)
 
 Ebben a szakaszban olyan leírásokat találsz melyek bizonyos esetekben könnyebbé tehetik a használatot, ugyanakkor minimális informatikai tapasztalatot és nagy odafigyelést igényelő műveletek.
 
@@ -19,11 +19,13 @@ Az akkumulátorok és model kapcsolataik a BattUse Widget ./batfiles mappájába
 Figyelem a fájlok a sorok Unix sorvég jelekkel (**LF**) vannak határolva. Kézzel módosítani körültekintést igényel. **Mindig készíts mentést!** 
 
 <u>A scriptek a hibás állományokat, hibásan kitöltött mezőket nem tolerálják.</u>
+
+
 **Ezeket a fájlokat biztonsági okokból érdemes időnként archiválni!**
 
 ## Model beállítások
 
-A model beállítások (Inputs,Behavier) a widget mappájában /WIDGETS/BattUse/models , “\[MODELL\_NEVE\].cfg” nevű, csv típusú állományban kerülnek tárolásra. Ennek az állománynak a másolásával könnyen hozhatod létre hasonló modellek azonos beállításait, illetve a beállítások mentését, archiválását is megvalósíthatod. A file nevében a model nevének pontosnak kell lennie!
+A model beállítások (Inputs,Behavier) a widget mappájában /WIDGETS/BattUse/models/\[MODELL\_NEVE\].cfg nevű, csv típusú állományban kerülnek tárolásra. Ennek az állománynak a másolásával könnyen hozhatod létre hasonló modellek azonos beállításait, illetve a beállítások mentését, archiválását is megvalósíthatod. A file nevében a model nevének pontosnak kell lennie!
 
 Tartalmát soha ne módosítsd kézzel\!
 
@@ -33,9 +35,11 @@ Minden repülés végén bejegyzést készít a BattUse ami az alább ismertetet
 
 Mentési helye beállítható a "Behavier” / “Log Path" mezőben.  
 
-A repülés napló CSV típusú, az oszlopokat “,” választja el a sorvég jel \\n\\r, kötelezően tartalmazza a fejléc sort. Bármely táblázat kezelővel beolvasható, feldolgozható. 
+A repülés napló CSV típusú, az oszlopokat “,” választja el, sorvég jel **LF** , kötelezően tartalmazza a fejléc sort. Bármely táblázat kezelővel beolvasható, feldolgozható. 
 
-A repülés naplót tartalmazó file neve: "FlyLog\_"\[YYYYMMDD\]\_\[model name\].csv Például: "FlyLog\_20260131\_TRex 700X.csv"
+A repülés naplót tartalmazó file neve: 
+"FlyLog\_"\[YYYYMMDD\]\_\[model name\].csv 
+Például: "FlyLog\_20260131\_TRex 700X.csv"
 
 A repülés napló az alábbi oszlopokat tartalmazza.
 
@@ -56,10 +60,10 @@ A repülés napló az alábbi oszlopokat tartalmazza.
 
 ## Akkumulátorokat és tulajdonságaikat tartalmazó táblázatról
 
-A legjobb mód a "BattUse Log Viewer" tool scrip használatával kialakítani az akkumulátorokat tartalmazó listát, de kézzel is megteheted. Ez az első használatba vétel során lehet gyorsabb.
-A táblázat bármely táblázat kezelővel, de akár egy szövegszerkesztővel is elkészíthető, formátuma csv, az oszlopokat "," választja el, sor végjel **LF** (Unix),  kötelezően az alábbi fejlécet tartalmazza:  
+A legjobb mód a "BattUse Log Viewer" tool scrip használatával kialakítani az akkumulátorokat tartalmazó listát, de kézzel is megteheted, ami az első használatba vétel során lehet gyorsabb.
+A táblázat bármely táblázat kezelővel, de akár egy szövegszerkesztővel is elkészíthető, formátuma csv, az oszlopokat "," választja el, sor végjel **LF** (Unix),  kötelezően az alábbi fejlécet tartalmazza:  *“id,maxCapacity,product,cells,maxVolt,earlyCount,count,firstStartDate,retireDate,lastStartDate,capacity"*
 
-*“id,maxCapacity,product,cells,maxVolt,earlyCount,count,firstStartDate,retireDate,lastStartDate,capacity"*
+Az oszlopokban szereplő karakteres adatok kötelezően idézőjelek között szerepelnek. Nézd a minta állományt!
 
 Az elkészített táblázatot a /WIDGETS/Battuse/batfiles mappába kell tenni, kötelezően **batfiles.csv** néven.
 Az akkumulátorok a táblázatban található sorrendben jelennek meg a kiválasztás során.
@@ -86,7 +90,8 @@ Az akkumulátorok a táblázatban található sorrendben jelennek meg a kiválas
 | **lastStartDate**  | utolsó start dátuma és ideje, kezdetben üres mező a BattUse tölti automatikusan.                                                                                                                                                                                       |
 | **capacity**       | <= maxCapacity, Numerikus egész szám, 1-99999, **kötelezően kitöltendő**. Az a kapacitás mAh-ban ami az akkumulátorból maximálisan kihasználható. Függ az akkumulátor korától, teljesített startoktól, állapotától. Ez az alapja a %-os merítési cél meghatározásának. |
 
-A táblázatban kötelezően használandó dátum formátum : **YYYYMMDDHHMMSS** példa: 20260314103505
+A táblázatban kötelezően használandó dátum formátum : 
+**YYYYMMDDHHMMSS** példa: 20260314103505
 
 ## Akkumulátorokat modelekhez kapcsoló táblázatról
 
@@ -95,9 +100,7 @@ A táblázat bármely táblázat kezelővel, de akár egy szövegszerkesztővel 
 
 *"batID,modelName"*
 
-### Akkumulátorokat modelekhez kapcsoló minta táblázat
-
-[Egy minta táblázatot letölthetsz innen.](files/demo_batmodel.csv)
+A mezők tartalma karakteres ezért idézőjelek között szerepelnek az adatok, lásd a minta táblát!
 
 ### Akkumulátorokat modelekhez kapcsoló táblázat oszlopainak leírása
 
@@ -108,3 +111,7 @@ Egy akkumulátorhoz több model is kapcsolható, több sorban.
 | ------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **batID**     | Az akumulátor táblában megadott akkumulátor "id" mező értéke.                                                                                                                                |
 | **modelName** | Az akkumulátorhoz kapcsolt model neve. Csak azok a modelek értelmezettek, melyek képernyőjén beállításra került a BattUse Widget (létezik a [model neve].cfg file a BattUse/models mappában) |
+
+### Akkumulátorokat modelekhez kapcsoló minta táblázat
+
+[Egy minta táblázatot letölthetsz innen.](files/demo_batmodel.csv)

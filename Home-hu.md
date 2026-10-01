@@ -26,7 +26,7 @@ Fejlesztés során tesztelve Radiomaster TX16S rádión.
 
 ## Kapcsolódó Tools Script : BattUse Log Viewer
 
-[BattUse Log Viewer wiki oldala](LogViewer-hu.md)
+[BattUse Log Viewer wiki oldala](LogViewer-hu)
 
 ## Pár mondat rólam
 
@@ -175,4 +175,6 @@ Mentési helye beállítható a "Behavier” / “Log Path" mezőben.
 
 A repülés naplót tartalmazó file neve: 
 
-"FlyLog\_"\[YYYYMMDD\]\_\[model name\].csv Például: "FlyLog\_20260131\_TRex 700X.csv"
+"FlyLog\_"\[YYYYMMDD\]\_\[model name\].csv 
+
+Például: "FlyLog\_20260131\_TRex 700X.csv"
