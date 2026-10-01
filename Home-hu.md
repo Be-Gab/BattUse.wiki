@@ -9,6 +9,10 @@ Minimum szükséges EdgeTx verzió: 2.11.5, Javasolt a legfrissebb.
 A Widget LVGL grafikai megjelenítést használ.  
 Fejlesztés során tesztelve Radiomaster TX16S rádión.
 
+[Technikai leírás](TechDescription-hu)
+
+[Gyakori hibák megoldásai](Solutions-hu)
+
 ## Alkalmazás célja / szolgáltatásai
 
 - Akkumulátorok repülés számlálása
@@ -112,17 +116,16 @@ A widget teljes képernyős módjában a “Behavior” képernyőn elérhető b
 
 1. BattUse Widget elhelyezése a model képernyőjén
 2. Model Timer beállítása visszaszámlálóra (Direction : "Show remain").
-3. Akkumulátorokat tartalmazó táblázat állomány létrehozása a megadott minta alapján.  -> *BattUse Log Viewer*
-4. Akkumulátor és modellek kapcsolat beállítása -> *BattUse Log Viewer*
-5. Input csatornák és értékek beállítása a Widget teljes képernyős módján, a “Input” képernyőn.  
-6. Viselkedés beállítása a Widget teljes képernyős módján, a “Behavior” képernyőn.
+3. Akkumulátor és modellek kapcsolat beállítása -> *BattUse Log Viewer* (Akkumulátorokat és kapcsolatokat tartalmazó táblázat állomány létrehozása a megadott minta alapján.)
+4. Input csatornák és értékek beállítása a Widget teljes képernyős módján, a “Input” képernyőn.
+5. Viselkedés beállítása a Widget teljes képernyős módján, a “Behavior” képernyőn.
 
 Javasolt a BattUse widget használatával az EdgetTX Companion \-ban ismerkedni.
 
 ## Akkumulátor választási lehetőségek
 
 Azokból az akkumulátorokból lehet választani melyek a "BattUse Log Viewer" script-ben a modelhez hozzá lettek rendelve.
-Két akkumulátor választási lehetőséget kínál BattUse.Ha a “Input” képernyőn nincs kiválasztott “Qucik Battery select channel” akkor a kiválasztás a Teljes képernyőre váltással tehető meg.
+Két akkumulátor választási lehetőséget kínál BattUse. Ha az “Input” képernyőn nincs kiválasztott “*Qucik Battery select channel*” akkor a kiválasztás a Teljes képernyőre váltással tehető meg.
 
 ### Full Screen
 
@@ -137,7 +140,7 @@ Ha az Input oldalon a "Quick select" csatorna be van állítva, (célszerűen eg
 A beállított csatorna (például S2 tekerő) értékének változtatásával lehet akkumulátort választani.   
 A tekerő használata nem jelent akkumulátor változást, ha a repülés megkezdődött. Az akkumulátor választást úgy is zárolni lehet, ha olyan képernyőre kerül ami jelenleg nem aktív.
 A képernyőn megjelenő négyzetek egy-egy az akkumulátor listában szereplő akkumulátort jelölnek, abban a sorrendben ahogy a táblázatban szerepelnek.
-Célszerű “Quick Select”  BattUse-Display mellé olyan BattUse-Display-t elhelyezni ami az aktuális akkumulátor adatait mutatja, például: “Battery Name” , “Product, Capacity”, “LastUse”  
+Célszerű “Quick Select”  BattUse-Display mellé olyan BattUse-Display-t elhelyezni ami az aktuális akkumulátor adatait mutatja, például: “Battery Name” , “Battery properties”, “LastUse”  
 Ha nincs kiválasztott Quick select csatorna, de a Quick Select  BattUse-Display képernyőre kerül, hibaüzenet jelenik meg.
 ![Quick select - akkumulátor választás](doc-img_BU/scr-quick-select.png)
 

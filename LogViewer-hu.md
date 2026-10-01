@@ -1,17 +1,21 @@
 # BattUse Log Viewer
 
-[To the English version](LogViewer.md)
+[To the English version](LogViewer)
 
 Widget verzió: 2026.10.01. 1.0 RC0 \- Teszt verzió  
-A widget jelen állapotában, megfelelő számú teszt hiányában, élesben történő használatra nem javasolt. Ugyanakkor nem tudok olyan helyzetről amikor a Widget hibája a repülés biztonságát befolyásolná.
+A widget jelen állapotában, megfelelő számú teszt hiányában, élesben történő használata nem javasolt. Ugyanakkor nem tudok olyan helyzetről amikor a Widget hibája a repülés biztonságát befolyásolná.
 
 Minimum szükséges EdgeTx verzió: 2.11.5, Javasolt a legfrissebb. 
 A Widget LVGL grafikai megjelenítést használ.  
 Fejlesztés során tesztelve Radiomaster TX16S rádión.
 
+[Technikai leírás](TechDescription-hu)
+
+[Gyakori hibák megoldásai](Solutions-hu)
+
 ## Kapcsolódó Widget Script : BatUse
 
-[BattUse Widget wiki oldala](https://www.example.com)
+[BattUse Widget wiki oldala](Home-hu)
 Telepített BatUse Widget nélkül Log Viewer nem használható.
 
 ## Alkalmazás célja / szolgáltatásai
@@ -101,7 +105,7 @@ Az akkumulátorok nem törölhetők, de használatból ki lehet vonni. Az akkumu
 
 Technikai adatok
 
-[Leírás a használt állományok tartalmáról, helyéről, felépítéséről](TechDescription-hu.md)
+[Leírás a használt állományok tartalmáról, helyéről, felépítéséről](TechDescription-hu)
 
 ## Hibaüzenetek jelentése, kezelése
 
