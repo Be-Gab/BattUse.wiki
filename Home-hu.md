@@ -22,8 +22,8 @@ Fejlesztés során tesztelve Radiomaster TX16S rádión.
 - Csatlakoztatott akkumulátor töltöttségi százalékának bemondása
 - Figyelmeztetések események bekövetkezésekor
 
-![FullScreen akkumulátor választás](../doc-img_BU/fullscr-showlog-A.png)
-![FullScreen akkumulátor választás](../doc-img_BU/scr-sample_b.png)
+![FullScreen akkumulátor választás](doc-img_BU/fullscr-showlog-A.png)
+![FullScreen akkumulátor választás](doc-img_BU/scr-sample_b.png)
 
 ## Kapcsolódó Tools Script : BattUse Log Viewer
 
@@ -88,7 +88,7 @@ Ha van csatorna (célszerűen valamelyik potméter: S1,S2,LS,RS) akkor azzal leh
 **Battery Cell**: Ha nincs kiválasztott akkumulátor, akkor BattUse ezzel számol. A model repült cella száma. Ha van kiválasztott akkumulátor, akkor az akkumulátorokat tartalmazó táblázatban szereplő cella számot használja.  
 **Timer**: Kötelezően kiválasztandó timer, aminek visszaszámlálónak kell lennie. A repülési idő használata a mAh-ra történő repülés mellett is kötelező. Az aktuális idő bemondatása egyéni felelősség, a kezdeti időben feltétlenül javasolt. Elhagyható ha a mA-ra történő repülés idő meghatározás megfelelően működik.
 
-![setinputs](../doc-img_BU\fullscr-setInputs.png "Set Inputs")
+![setinputs](doc-img_BU\fullscr-setInputs.png "Set Inputs")
 
 ### Viselkedés beállítások
 
@@ -105,9 +105,9 @@ A widget teljes képernyős módjában a “Behavior” képernyőn elérhető b
 **Haptic sign when Fly mAh reach**: Az itt megadott fogyasztott mAh százalék értéknél a rádió rezgéssel jelez.  
 **Haptic warning when overuse in every sec**: Ha felhasználásra került a leszállási cél eléréséhez felhasználható mAh, akkor a megadott másodpercenként rezgéssel és bemondással jelez a rádió.
 
-![behavior](../doc-img_BU\fullscr-behavior-A.png "Behavior")
+![behavior](doc-img_BU\fullscr-behavior-A.png "Behavior")
 
-![behaviorB](../doc-img_BU\fullscr-behavior-B.png "Behavior")
+![behaviorB](doc-img_BU\fullscr-behavior-B.png "Behavior")
 
 ### Beállítási lépések
 
@@ -129,7 +129,7 @@ Két akkumulátor választási lehetőséget kínál BattUse. Ha az “Input” 
 A “Select Bat” képernyőn görgethető módon megjelennek az akkumulátorok és fontosabb adataik. Az utolsó használat dátuma és ideje piros, ha az akkumulátor utolsó használata az aktuális napon történt.(Fontos információ ha nem a reptéren töltöd az akkumulátoraid. )  
 Kattints az akkumulátorra és a kiválasztás megtörténik, BattUse kilép a teljes képernyős módból.
 
-![FullScreen akkumulátor választás](../doc-img_BU/fullscr-select_battery.png)
+![FullScreen akkumulátor választás](doc-img_BU/fullscr-select_battery.png)
 
 ### Quick Select
 
@@ -139,7 +139,7 @@ A tekerő használata nem jelent akkumulátor változást, ha a repülés megkez
 A képernyőn megjelenő négyzetek egy-egy az akkumulátor listában szereplő akkumulátort jelölnek, abban a sorrendben ahogy a táblázatban szerepelnek.
 Célszerű “Quick Select”  BattUse-Display mellé olyan BattUse-Display-t elhelyezni ami az aktuális akkumulátor adatait mutatja, például: “Battery Name” , “Battery properties”, “LastUse”  
 Ha nincs kiválasztott Quick select csatorna, de a Quick Select  BattUse-Display képernyőre kerül, hibaüzenet jelenik meg.
-![Quick select - akkumulátor választás](../doc-img_BU/scr-quick-select.png)
+![Quick select - akkumulátor választás](doc-img_BU/scr-quick-select.png)
 
 ## Megjelenítő Widgetek
 
@@ -168,9 +168,9 @@ Teljes képernyős módban a "Log" gombra kattintva érhetők el a repülési na
 A widget korlátos futási ideje miatt csak az aktuálsi nap repülései tekinthetők meg. 
 A bővebb részletes adatok lekérdezése a "*BattUse Log Viewer*" OneTime scripttel történik.
 
-![showlogA](../doc-img_BU\fullscr-showlog-A.png "Show log")
+![showlogA](doc-img_BU\fullscr-showlog-A.png "Show log")
 
-![showlogB](../doc-img_BU\fullscr-showlog-B.png "Show log")
+![showlogB](doc-img_BU\fullscr-showlog-B.png "Show log")
 
 Minden repülés végén BattUse bejegyzést készít a napi repüléseket tartalmazó napló állományba.
 
