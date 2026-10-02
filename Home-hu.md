@@ -19,6 +19,7 @@ Fejlesztés során tesztelve Radiomaster TX16S rádión.
 - Repülés napló készítése és megjelenítése 
 - mAh értékre történő repülés személyre szabható támogatása  
 - Backup fedélzeti akkumulátor kezelése  
+- Csatlakoztatott akkumulátor töltöttségi százalékának bemondása
 - Figyelmeztetések események bekövetkezésekor
 
 ![FullScreen akkumulátor választás](doc-img_BU/fullscr-showlog-A.png)
@@ -66,6 +67,8 @@ Nem használható a fogyasztott mAmper értéken alapuló repülés.
 ### Működés kiválasztott akkumulátor nélkül
 
 Akkumulátor nélküli repülés során nem használható a mAmp alapú repülés időzítés, az akkumulátor ciklusszámának növelése sem történik meg.
+
+Az akkumulátor csatlakoztatásakor vagy az első alkalommal történő FM-1 kapcsoláskor figyelmeztető hang üzenet, ha nincs kiválasztott akkumulátor.
 
 ## Beállítások
 
@@ -174,7 +177,5 @@ Minden repülés végén BattUse bejegyzést készít a napi repüléseket tarta
 Mentési helye beállítható a "Behavier” / “Log Path" mezőben.
 
 A repülés naplót tartalmazó file neve: 
-
 "FlyLog\_"\[YYYYMMDD\]\_\[model name\].csv 
-
 Például: "FlyLog\_20260131\_TRex 700X.csv"

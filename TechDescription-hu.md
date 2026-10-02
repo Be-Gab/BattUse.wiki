@@ -20,7 +20,6 @@ Figyelem a fájlok a sorok Unix sorvég jelekkel (**LF**) vannak határolva. Ké
 
 <u>A scriptek a hibás állományokat, hibásan kitöltött mezőket nem tolerálják.</u>
 
-
 **Ezeket a fájlokat biztonsági okokból érdemes időnként archiválni!**
 
 ## Model beállítások
