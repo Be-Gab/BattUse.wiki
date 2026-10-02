@@ -2,7 +2,7 @@
 
 # BattUse Log Viewer
 
-[To the English version](Home)
+[To the English version](../Home)
 
 Ebben a szakaszban olyan leírásokat találsz melyek bizonyos esetekben könnyebbé tehetik a használatot, ugyanakkor minimális informatikai tapasztalatot és nagy odafigyelést igényelő műveletek.
 
@@ -69,7 +69,7 @@ Az akkumulátorok a táblázatban található sorrendben jelennek meg a kiválas
 
 ### Akkumulátorokat tartalmazó minta táblázat
 
-[Egy minta táblázatot letölthetsz innen.](files/demo_batteries.csv)
+[Egy minta táblázatot letölthetsz innen.](../files/demo_batteries.csv)
 
 ### Akkumulátorokat tartalmazó táblázat oszlopainak leírása
 
@@ -113,4 +113,4 @@ Egy akkumulátorhoz több model is kapcsolható, több sorban.
 
 ### Akkumulátorokat modelekhez kapcsoló minta táblázat
 
-[Egy minta táblázatot letölthetsz innen.](files/demo_batmodel.csv)
+[Egy minta táblázatot letölthetsz innen.](../files/demo_batmodel.csv)
