@@ -5,6 +5,10 @@
 
 ---
 
+[Test method and data for Companion](Test)
+
+---
+
 **Documentation**
 
 * [BattUse Widget](Home)
