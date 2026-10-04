@@ -1,6 +1,6 @@
 # Test method and data for Companion
 
-![Test data, dovnload this!](files/BatUse_test_data.zip)
+[Test data, download this!](https://github.com/Be-Gab/BattUseTest/raw/refs/heads/main/BattUse_test_data.zip)
 
 ## Install
 
