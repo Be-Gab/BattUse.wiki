@@ -42,20 +42,20 @@ For example: "FlyLog_20260131_TRex 700X.csv"
 
 The flight log contains the following columns.
 
-| Field           | Description                                                                                   |
-| --------------- | ---------------------------------------------------------------------------------------- |
-| startFly        | The date and time of the start of the flight.                                                      |
-| endFly          | The date and time of the end of the flight.                                                   |
-| flyTime         | The active time of the flight, while the model was not in Normal Mode. Based on Timer.          |
-| batteryID       | The unique identifier of the selected, used battery.                                 |
-| batteryProduct  | The name of the manufacturer of the selected, used battery.                            |
-| startCount      | How many times the battery has been flown ( batteryfile.earlyCount + batteryfile.count ) |
-| startBatVolt    | The voltage of the battery at the moment of connection.                                 |
-| startBatPercent | The charge percentage of the battery based on its voltage at the moment of connection. |
-| endBatVolt      | The voltage of the battery at the moment of disconnection.                                    |
-| endBatPercent   | The charge percentage of the battery based on its voltage at the moment of disconnection.    |
-| mAmpFly         | The amount of mAh flown out during the start.                                                   |
-| maxAmp          | The highest instantaneous consumption during the start, in Amperes.                             |
+| Field           | Description                                                                               |
+| --------------- | ----------------------------------------------------------------------------------------- |
+| startFly        | The date and time of the start of the flight.                                             |
+| endFly          | The date and time of the end of the flight.                                               |
+| flyTime         | The active time of the flight, while the model was not in Normal Mode. Based on Timer.    |
+| batteryID       | The unique identifier of the selected, used battery.                                      |
+| batteryProduct  | The name of the manufacturer of the selected, used battery.                               |
+| startCount      | How many times the battery has been flown ( batteryfile.earlyCount + batteryfile.count )  |
+| startBatVolt    | The voltage of the battery at the moment of connection.                                   |
+| startBatPercent | The charge percentage of the battery based on its voltage at the moment of connection.    |
+| endBatVolt      | The voltage of the battery at the moment of disconnection.                                |
+| endBatPercent   | The charge percentage of the battery based on its voltage at the moment of disconnection. |
+| mAmpFly         | The amount of mAh flown out during the start.                                             |
+| maxAmp          | The highest instantaneous consumption during the start, in Amperes.                       |
 
 ## About the table containing the batteries and their properties
 
@@ -69,24 +69,24 @@ The batteries appear in the selection in the order found in the table.
 
 ### Sample table containing batteries
 
-[You can download a sample table from here.](../files/demo_batteries.csv)
+[You can download a sample table from here.](https://github.com/Be-Gab/BattUseTest/raw/refs/heads/main/demo_batteries.csv)
 
 ### Description of the columns of the table containing batteries
 
 **Attention!** The program does not check the data, it expects them to be correct. Incorrect data result in incorrect operation!!
 
-| Field name          | Description                                                                                                                                                                                                                                                                 |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **id**             | The unique identifier of the battery, **mandatory to fill**. Preferably display it on the battery. Alphanumeric, max 6 characters, **must be unique** in the table.                                                                                             |
-| **maxCapacity**    | The capacity of the battery in mAh. Numeric integer, 1-99999, mandatory to fill. Factory value that is indicated on the battery.                                                                                                                            |
-| **product**        | The manufacturer of the battery, 12 characters                                                                                                                                                                                                                                   |
-| **cells**          | The number of cells of the battery, 1-99, numeric integer, mandatory to fill.                                                                                                                                                                                              |
-| **maxVolt**        | The cell voltage of the battery charged to 100%. Generally “4.2”, if higher the battery receives the “HV” mark.                                                                                                                                                  |
-| **earlyCount**     | The number of starts before the use of BattUse.                                                                                                                                                                                                                             |
+| Field name         | Description                                                                                                                                                                                                                                                             |
+| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **id**             | The unique identifier of the battery, **mandatory to fill**. Preferably display it on the battery. Alphanumeric, max 6 characters, **must be unique** in the table.                                                                                                     |
+| **maxCapacity**    | The capacity of the battery in mAh. Numeric integer, 1-99999, mandatory to fill. Factory value that is indicated on the battery.                                                                                                                                        |
+| **product**        | The manufacturer of the battery, 12 characters                                                                                                                                                                                                                          |
+| **cells**          | The number of cells of the battery, 1-99, numeric integer, mandatory to fill.                                                                                                                                                                                           |
+| **maxVolt**        | The cell voltage of the battery charged to 100%. Generally “4.2”, if higher the battery receives the “HV” mark.                                                                                                                                                         |
+| **earlyCount**     | The number of starts before the use of BattUse.                                                                                                                                                                                                                         |
 | **count**          | The number of starts counted by BattUse, initial value 0. The number of starts of the battery = count + earlyCount.                                                                                                                                                     |
-| **firstStartDate** | The date of the first start, for administrative purposes, in date format. See its format at the end of the description. Empty in the case of a never used battery, BattUse fills it.                                                                                                                |
-| **retireDate**     | Date of withdrawal from use. If filled, the battery will not be selectable, initially empty.                                                                                                                                                                   |
-| **lastStartDate**  | date and time of the last start, initially empty field filled automatically by BattUse.                                                                                                                                                                                       |
+| **firstStartDate** | The date of the first start, for administrative purposes, in date format. See its format at the end of the description. Empty in the case of a never used battery, BattUse fills it.                                                                                    |
+| **retireDate**     | Date of withdrawal from use. If filled, the battery will not be selectable, initially empty.                                                                                                                                                                            |
+| **lastStartDate**  | date and time of the last start, initially empty field filled automatically by BattUse.                                                                                                                                                                                 |
 | **capacity**       | <= maxCapacity, Numeric integer, 1-99999, **mandatory to fill**. The capacity in mAh that can be maximally utilized from the battery. Depends on the age of the battery, the starts completed, its condition. This is the basis for determining the % depletion target. |
 
 The date format mandatory to use in the table:
@@ -106,11 +106,11 @@ The content of the fields is character-based therefore the data are between quot
 **Attention!** The program does not check the data, it expects them to be correct. Incorrect data result in incorrect operation.
 Multiple models can be linked to one battery, in multiple rows.
 
-| Field name     | Description                                                                                                                                                                                       |
-| ------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **batID**     | The value of the "id" field of the battery specified in the battery table.                                                                                                                                |
+| Field name    | Description                                                                                                                                                                                       |
+| ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **batID**     | The value of the "id" field of the battery specified in the battery table.                                                                                                                        |
 | **modelName** | The name of the model linked to the battery. Only those models are interpreted on whose screen the BattUse Widget has been set up (the [model name].cfg file exists in the BattUse/models folder) |
 
 ### Sample table linking batteries to models
 
-[You can download a sample table from here.](../files/demo_batmodel.csv)
+[You can download a sample table from here.](https://github.com/Be-Gab/BattUseTest/raw/refs/heads/main/demo_batmodel.csv)
