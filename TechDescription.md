@@ -69,7 +69,7 @@ The batteries appear in the selection in the order found in the table.
 
 ### Sample table containing batteries
 
-[You can download a sample table from here.](https://github.com/Be-Gab/BattUseTest/raw/refs/heads/main/demo_batteries.csv)
+[You can download a sample table from here.](https://github.com/Be-Gab/BattUseTest/raw/refs/heads/main/demo_batteries.zip)
 
 ### Description of the columns of the table containing batteries
 
@@ -113,4 +113,4 @@ Multiple models can be linked to one battery, in multiple rows.
 
 ### Sample table linking batteries to models
 
-[You can download a sample table from here.](https://github.com/Be-Gab/BattUseTest/raw/refs/heads/main/demo_batmodel.csv)
+[You can download a sample table from here.](https://github.com/Be-Gab/BattUseTest/raw/refs/heads/main/demo_batmodel.zip)

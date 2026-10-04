@@ -69,7 +69,7 @@ Az akkumulátorok a táblázatban található sorrendben jelennek meg a kiválas
 
 ### Akkumulátorokat tartalmazó minta táblázat
 
-[Egy minta táblázatot letölthetsz innen.](https://github.com/Be-Gab/BattUseTest/raw/refs/heads/main/demo_batteries.csv)
+[Egy minta táblázatot letölthetsz innen.](https://github.com/Be-Gab/BattUseTest/raw/refs/heads/main/demo_batteries.zip)
 
 ### Akkumulátorokat tartalmazó táblázat oszlopainak leírása
 
@@ -113,4 +113,4 @@ Egy akkumulátorhoz több model is kapcsolható, több sorban.
 
 ### Akkumulátorokat modelekhez kapcsoló minta táblázat
 
-[Egy minta táblázatot letölthetsz innen.](https://github.com/Be-Gab/BattUseTest/raw/refs/heads/main/demo_batmodel.csv)
+[Egy minta táblázatot letölthetsz innen.](https://github.com/Be-Gab/BattUseTest/raw/refs/heads/main/demo_batmodel.zip)
