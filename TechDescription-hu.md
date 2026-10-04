@@ -2,7 +2,7 @@
 
 # BattUse Log Viewer
 
-[To the English version](../Home)
+[To the English version](TechDescription)
 
 Ebben a szakaszban olyan leírásokat találsz melyek bizonyos esetekben könnyebbé tehetik a használatot, ugyanakkor minimális informatikai tapasztalatot és nagy odafigyelést igényelő műveletek.
 

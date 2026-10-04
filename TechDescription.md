@@ -2,7 +2,7 @@
 
 # BattUse Log Viewer
 
-[To the Hungarian version](../Home-hu)
+[To the Hungarian version](TechDescription-hu)
 
 In this section you will find descriptions that can make usage easier in certain cases, while at the same time requiring minimal IT experience and great care.
 
