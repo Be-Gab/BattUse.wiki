@@ -1,10 +1,10 @@
 # Test method and data for Companion
 
-[Test data, dovnload this!](files/BatUse_test_data.zip)
+![Test data, dovnload this!](files/BatUse_test_data.zip)
 
 ## Install
 
-Elvárás hogy a legfrisseb companion program telepítve van a számítógépedre.
+It is expected that the latest companion program is installed on your computer.
 
 Copy *BattUse* widget to companion SDcard /WIDGETS/BattUse directory. 
 
@@ -24,14 +24,10 @@ Download the test data and uzip into /WIDGETS/BattUse, overwrite the files in ne
 
 1. Start companion
 
-2. Create new "Models and settings" file. Menu: File / New ( Ctrl+N )
+2. Create new "Models and settings" file. Companion menu: File / New ( Ctrl+N )
 
-3. Menu : Models / Import model ( Ctrl + Alt + O ). Select *BattUse Test.yml* file from the zip file and press Open button.
+3. Companion menu : Models / Import model ( Ctrl + Alt + O ). Select *BattUse Test.yml* file from the zip file and press Open button.
 
 4. Companion menu : File / Save ( Ctrl + S ), save "Models and settings" file.
 
 5. Right click on "BattUse Test" model, click on *Simulate Model* menu
-
-
-
-

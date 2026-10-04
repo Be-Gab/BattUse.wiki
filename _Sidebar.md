@@ -14,7 +14,7 @@
 * [BattUse Widget](Home)
 * [BattUse Log Viewer](LogViewer)
 * [Technikal description](TechDescription)
-* [Problem solutions](Solutions))
+* [Problem solutions](Solutions)
 
 **Magyar nyelven**
 
