@@ -11,7 +11,7 @@ Copy *BattUse* widget to companion SDcard /WIDGETS/BattUse directory.
 Copy *BattUse Log Viewer* to companion SDcard /SCRIPTS/TOOLS directory. 
 
 Copy the *BUtest.lua* from the zip to companion SDcard /SCRIPTS/MIXES directory.
-Soha ne használd, telepítsd ezt a programot éles használatba, ne töltsd a rádiódra!
+Soha ne használd, telepítsd ezt a programot éles használatba, ne töltsd a rádióadódra!
 
 ## Test data
 
@@ -47,6 +47,4 @@ BU_A néven a repülés legmagasabb pillanatnyi fogyasztása, Amper. Véletlensz
 
 A repülés mód változtatásához használd az **SE** kapcsolót.
 
-
-
-Itt egy videó egy teljes repülési ciklusról:
+Itt egy rövid videó egy teljes repülési ciklusról:
