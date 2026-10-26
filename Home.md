@@ -184,7 +184,7 @@ Currently the following displays are available:
 | Peak current       | No                            |
 | Battery properties | No                            |
 | Quick Selector     | No                            |
-| Flight Count       | No                            |
+| Flight Count       | Yes                           |
 
 ## Querying the flight log
 

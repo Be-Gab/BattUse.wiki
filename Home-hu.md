@@ -185,7 +185,7 @@ Jelenleg a következő kijelzők érhetők el:
 | Peak current       | Nem                            |
 | Battery properties | Nem                            |
 | Quick Selector     | Nem                            |
-| Flight Count       | Nem                            |
+| Flight Count       | Igen                           |
 
 ## Repülési napló lekérdezése
 
