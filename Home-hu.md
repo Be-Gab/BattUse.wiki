@@ -10,6 +10,8 @@ Minimum szükséges EdgeTx verzió: 2.11.5, Javasolt a legfrissebb.
 A Widget LVGL grafikai megjelenítést használ. 
 Fejlesztés során tesztelve Radiomaster TX16S rádión.
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/Z2S529OZQP)
+
 [Technikai leírás](TechDescription-hu)
 
 [Gyakori hibák megoldásai](Solutions-hu)

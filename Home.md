@@ -10,6 +10,8 @@ Minimum required EdgeTx version: 2.11.5, the latest is recommended.
 The Widget uses LVGL graphical display.
 Developed and tested on a Radiomaster TX16S radio.
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/Z2S529OZQP)
+
 [Technical description](TechDescription)
 
 [Solutions for common errors](Solutions)
