@@ -208,3 +208,7 @@ A repülés naplót tartalmazó file neve:
 "FlyLog\_"\[YYYYMMDD\]\_\[model name\].csv
 
 Például: "FlyLog\_20260131\_TRex 700X.csv"
+
+## Licenc és felelősség
+
+Ez a projekt a **GNU General Public License v3.0** feltételei szerint érhető el. A licenc teljes szövege a `LICENSE` fájlban található, amely többek között rögzíti, hogy a szoftver garancia nélkül („úgy, ahogy van”) kerül átadásra, és a fejlesztők nem vonhatók felelősségre a program használatából eredő esetleges károkért.

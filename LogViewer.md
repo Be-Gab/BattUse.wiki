@@ -131,3 +131,9 @@ One (or both) of the following files is missing. Place the BattUse widget on the
 
 - batmodel.csv
 - batteries.csv
+
+## License & Disclaimer
+
+This project is licensed under the terms of the **GNU General Public License v3.0**. 
+
+The full text of the license is available in the `LICENSE` file. Please note that the software is provided "as is", without warranty of any kind. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability arising from, out of, or in connection with the software or its use.
